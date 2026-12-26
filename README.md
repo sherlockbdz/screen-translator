@@ -19,7 +19,7 @@ cd screen-translator
    - 框完会**自动识别并翻译一次**，译文显示在底部控制条；之后想再翻当前画面，点控制条上的蓝色「识别一次」按钮即可
    - 区域只在**本次运行内**记住（切换设置、显示模式、字号都不会丢），**退出程序即忘**，下次启动重新框
 
-> 不想装 Python：直接到 [Releases](../../releases/latest) 下载 `ScreenTranslator.exe`（单文件，64 位 Windows，双击即用）；也可以按下方「打包成 exe」本地用 `build.bat` 一键生成。
+> 不想装 Python：直接到 [Releases](https://github.com/sherlockbdz/screen-translator/releases/latest) 下载 `ScreenTranslator.exe`（单文件，64 位 Windows，双击即用）；也可以按下方「打包成 exe」本地用 `build.bat` 一键生成。
 > 仓库**不包含**任何 API Key；`config.json` 已在 `.gitignore` 中，首次运行自动生成。想预先配置可复制 `config.example.json` 为 `config.json` 再改。
 
 > 游戏请使用**无边框窗口 / 窗口化**模式，独占全屏会挡住所有置顶窗口。
@@ -162,7 +162,7 @@ cd screen-translator
 
 ## 打包成 exe（免装 Python）
 
-预编译好的单文件 exe 见 **[Releases → ScreenTranslator.exe](../../releases/latest)**（约 107 MB，直接双击运行，无需装 Python）。
+预编译好的单文件 exe 见 **[Releases → ScreenTranslator.exe](https://github.com/sherlockbdz/screen-translator/releases/latest)**（约 107 MB，直接双击运行，无需装 Python）。
 
 仓库源码不提交打包产物（超出 Git 仓库建议体积）。改完代码后想自己重新打包：
 
