@@ -1,0 +1,23 @@
+# Python / 构建产物
+__pycache__/
+*.py[cod]
+.venv/
+.venv_*/
+build/
+dist/
+*.spec
+*.egg-info/
+
+# 本地运行数据（不要提交：config.json 里可能有你自己的 API Key）
+config.json
+dist/config.json
+cache.json
+*.log
+*.tmp
+.env
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

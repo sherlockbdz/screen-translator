@@ -1,0 +1,2 @@
+# .bat 脚本使用 GBK 编码 + CRLF，禁止 Git 做换行/编码转换（否则中文 cmd 会解析失败）
+*.bat binary

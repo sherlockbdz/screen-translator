@@ -1,0 +1,8 @@
+# 实时屏幕翻译 · 依赖清单
+# 注：需要带 tkinter 的 Python（python.org 官方安装包默认自带，不要用精简/嵌入式发行版）
+mss>=10.0
+requests>=2.31
+keyboard>=0.13.5
+numpy>=1.26
+pillow>=10.0
+rapidocr-onnxruntime>=1.2.3
